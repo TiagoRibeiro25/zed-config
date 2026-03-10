@@ -28,7 +28,7 @@
     "git_panel": {
         "dock": "right",
     },
-    "icon_theme": "VSCode Icons for Zed (Dark Official Icons)",
+    "icon_theme": "Colored Zed Icons Theme Dark",
     "session": {
         "trust_all_worktrees": true,
     },
@@ -62,8 +62,8 @@
     "soft_wrap": "editor_width",
     "tab_size": 4,
     "base_keymap": "VSCode",
-    "ui_font_size": 18,
-    "buffer_font_size": 15.0,
+    "ui_font_size": 15,
+    "buffer_font_size": 15,
     "theme": {
         "mode": "system",
         "light": "One Light",
