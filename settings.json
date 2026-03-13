@@ -10,7 +10,7 @@
     "agent": {
         "default_model": {
             "provider": "copilot_chat",
-            "model": "gpt-5.2",
+            "model": "gemini-3.1-pro-preview",
             "enable_thinking": false,
         },
         "favorite_models": [],
