@@ -17,9 +17,10 @@
 	"buffer_line_height": { "custom": 1.5 },
 	"agent": {
 		"default_model": {
-			"provider": "copilot_chat",
-			"model": "gemini-3.1-pro-preview",
-			"enable_thinking": false,
+			"effort": "high",
+   "provider": "copilot_chat",
+			"model": "gpt-5.3-codex",
+			"enable_thinking": true,
 		},
 		"favorite_models": [],
 		"model_parameters": [],
