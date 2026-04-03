@@ -10,7 +10,7 @@
 	"tabs": {
 		"file_icons": true,
 	},
-	"hard_tabs": true,
+	"hard_tabs": false,
 	"prettier": {
 		"allowed": true,
 	},
