@@ -37,7 +37,11 @@
 	"git_panel": {
 		"dock": "right",
 	},
-	"icon_theme": "Clean VSCode Icon Theme",
+	"icon_theme": {
+  "mode": "light",
+  "light": "Clean VSCode Icon Theme",
+  "dark": "Clean VSCode Icon Theme"
+ },
 	"session": {
 		"trust_all_worktrees": true,
 	},
@@ -74,7 +78,11 @@
 	"base_keymap": "VSCode",
 	"ui_font_size": 15,
 	"buffer_font_size": 14.5,
-	"theme": "VSCode Dark Modern",
+	"theme": {
+  "mode": "dark",
+  "light": "One Light",
+  "dark": "VSCode Dark Modern"
+ },
 	"diagnostics": {
 		"button": true,
 		"include_warnings": true,
