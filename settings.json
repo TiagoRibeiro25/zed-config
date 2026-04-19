@@ -7,91 +7,93 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-	"tabs": {
-		"file_icons": true,
-	},
-	"hard_tabs": false,
-	"prettier": {
-		"allowed": true,
-	},
-	"buffer_line_height": { "custom": 1.5 },
-	"agent": {
-		"default_model": {
-			"effort": "high",
-   "provider": "copilot_chat",
-			"model": "gpt-5.3-codex",
-			"enable_thinking": true,
-		},
-		"favorite_models": [],
-		"model_parameters": [],
-	},
-	"edit_predictions": {
-		"provider": "copilot",
-	},
-	"collaboration_panel": {
-		"dock": "right",
-	},
-	"outline_panel": {
-		"dock": "right",
-	},
-	"git_panel": {
-		"dock": "right",
-	},
-	"icon_theme": {
-  "mode": "light",
-  "light": "Clean VSCode Icon Theme",
-  "dark": "Clean VSCode Icon Theme"
- },
-	"session": {
-		"trust_all_worktrees": true,
-	},
-	"terminal": {
-		"font_size": 14.0,
-		"font_family": "JetBrainsMono Nerd Font Mono",
-		"blinking": "on",
-	},
-	"telemetry": {
-		"diagnostics": false,
-		"metrics": false,
-	},
-	"project_panel": {
-		"dock": "right",
-		"auto_fold_dirs": false,
-	},
-	"sticky_scroll": {
-		"enabled": false,
-	},
-	"minimap": {
-		"show": "never",
-	},
-	"cursor_shape": "block",
-	"cursor_blink": true,
-	"buffer_font_family": "JetBrainsMono Nerd Font Mono",
-	"ui_font_family": "JetBrainsMono Nerd Font Mono",
-	"file_types": {
-		"dotenv": [".env*", "*.env*"],
-	},
-	"linked_edits": true,
-	"ensure_final_newline_on_save": true,
-	"soft_wrap": "editor_width",
-	"tab_size": 4,
-	"base_keymap": "VSCode",
-	"ui_font_size": 15,
-	"buffer_font_size": 14.5,
-	"theme": {
-  "mode": "dark",
-  "light": "One Light",
-  "dark": "VSCode Dark Modern"
- },
-	"diagnostics": {
-		"button": true,
-		"include_warnings": true,
-		"inline": {
-			"enabled": true,
-			"update_debounce_ms": 150,
-			"padding": 4,
-			"min_column": 0,
-			"max_severity": null,
-		},
-	},
+    "agent": {
+        "default_model": {
+            "effort": "high",
+            "enable_thinking": true,
+            "model": "gpt-5.3-codex",
+            "provider": "copilot_chat",
+        },
+        "favorite_models": [],
+        "model_parameters": [],
+    },
+    "base_keymap": "VSCode",
+    "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+    "buffer_font_size": 14.5,
+    "buffer_line_height": {
+        "custom": 1.5,
+    },
+    "collaboration_panel": {
+        "dock": "right",
+    },
+    "cursor_blink": true,
+    "cursor_shape": "block",
+    "edit_predictions": {
+        "disabled_globs": [],
+        "provider": "copilot",
+    },
+    "ensure_final_newline_on_save": true,
+    "file_types": {
+        "dotenv": [".env*", "*.env*"],
+    },
+    "git": {
+        "inline_blame": {
+            "enabled": false,
+        },
+    },
+    "git_panel": {
+        "dock": "right",
+    },
+    "hard_tabs": false,
+    "icon_theme": {
+        "dark": "Clean VSCode Icon Theme",
+        "light": "Clean VSCode Icon Theme",
+        "mode": "light",
+    },
+    "linked_edits": true,
+    "minimap": {
+        "show": "never",
+    },
+    "outline_panel": {
+        "dock": "right",
+    },
+    "prettier": {
+        "allowed": true,
+    },
+    "project_panel": {
+        "auto_fold_dirs": false,
+        "dock": "right",
+    },
+    "session": {
+        "trust_all_worktrees": true,
+    },
+    "soft_wrap": "editor_width",
+    "tab_size": 4,
+    "tabs": {
+        "file_icons": true,
+    },
+    "telemetry": {
+        "diagnostics": false,
+        "metrics": false,
+    },
+    "terminal": {
+        "blinking": "on",
+        "font_family": "JetBrainsMono Nerd Font Mono",
+        "font_size": 14.0,
+    },
+    "theme": {
+        "dark": "VSCode Dark Modern",
+        "light": "One Light",
+        "mode": "dark",
+    },
+    "toolbar": {
+        "breadcrumbs": false,
+        "quick_actions": false,
+    },
+    "ui_font_family": "JetBrainsMono Nerd Font Mono",
+    "ui_font_size": 14,
+    "show_whitespaces": "none",
+    "sticky_scroll": {
+        "enabled": false,
+    },
 }
