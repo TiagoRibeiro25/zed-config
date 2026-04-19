@@ -48,7 +48,7 @@
     "icon_theme": {
         "dark": "Clean VSCode Icon Theme",
         "light": "Clean VSCode Icon Theme",
-        "mode": "light",
+        "mode": "dark",
     },
     "linked_edits": true,
     "minimap": {
