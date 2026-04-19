@@ -84,7 +84,6 @@
     "theme": {
         "dark": "VSCode Dark Modern",
         "light": "One Light",
-        "mode": "dark",
     },
     "toolbar": {
         "breadcrumbs": false,
