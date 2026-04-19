@@ -46,7 +46,7 @@
     },
     "hard_tabs": false,
     "icon_theme": {
-        "dark": "Clean VSCode Icon Theme",
+        "dark": "VSCode Icons for Zed (Dark)",
         "light": "Clean VSCode Icon Theme",
         "mode": "dark",
     },
