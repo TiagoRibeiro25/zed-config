@@ -6,33 +6,45 @@
 // To see the default key bindings run `zed: open default keymap`
 // from the command palette.
 [
-  {
-    "context": "Workspace",
-    "bindings": {
-      // "shift shift": "file_finder::Toggle"
+    {
+        "context": "Editor",
+        "bindings": {
+            "alt-shift-f": "editor::Format",
+        },
     },
-  },
-  {
-    "context": "Editor && vim_mode == insert",
-    "bindings": {
-      // "j k": "vim::NormalBefore"
+    {
+        "context": "Editor",
+        "bindings": {
+            "alt-shift-a": [
+                "editor::ToggleComments",
+                {
+                    "advance_downwards": false,
+                },
+            ],
+        },
     },
-  },
-  {
-    "context": "Editor",
-    "bindings": {
-      "alt-shift-f": "editor::Format"
-    }
-  },
-  {
-    "context": "Editor",
-    "bindings": {
-      "alt-shift-a": [
-        "editor::ToggleComments",
-        {
-          "advance_downwards": false
-        }
-      ]
-    }
-  }
+    {
+        "context": "Workspace",
+        "bindings": {
+            "ctrl-alt-b": "workspace::ToggleLeftDock",
+        },
+    },
+    {
+        "context": "Workspace",
+        "unbind": {
+            "ctrl-b": "workspace::ToggleLeftDock",
+        },
+    },
+    {
+        "context": "Workspace",
+        "bindings": {
+            "ctrl-b": "workspace::ToggleRightDock",
+        },
+    },
+    {
+        "context": "Workspace",
+        "unbind": {
+            "ctrl-alt-b": "workspace::ToggleRightDock",
+        },
+    },
 ]

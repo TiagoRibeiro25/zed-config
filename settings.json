@@ -7,7 +7,10 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "format_on_save": "off",
+    "colorize_brackets": true,
     "agent": {
+        "dock": "right",
         "default_model": {
             "effort": "high",
             "enable_thinking": true,
@@ -46,9 +49,18 @@
     },
     "hard_tabs": false,
     "icon_theme": {
-        "dark": "VSCode Icons for Zed (Dark)",
+        "dark": "Material Icon Theme",
         "light": "Clean VSCode Icon Theme",
         "mode": "dark",
+    },
+    "theme_overrides": {
+        "VSCode Dark Modern": {
+            "syntax": {
+                "tag.component.jsx":{
+                    "color": "#4ec8b0"
+                }
+            }
+        },
     },
     "linked_edits": true,
     "minimap": {
@@ -90,7 +102,7 @@
         "quick_actions": false,
     },
     "ui_font_family": "JetBrainsMono Nerd Font Mono",
-    "ui_font_size": 14,
+    "ui_font_size": 16,
     "show_whitespaces": "none",
     "sticky_scroll": {
         "enabled": false,
