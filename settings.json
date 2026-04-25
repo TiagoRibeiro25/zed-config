@@ -56,10 +56,10 @@
     "theme_overrides": {
         "VSCode Dark Modern": {
             "syntax": {
-                "tag.component.jsx":{
-                    "color": "#4ec8b0"
-                }
-            }
+                "tag.component.jsx": {
+                    "color": "#4ec8b0",
+                },
+            },
         },
     },
     "linked_edits": true,
