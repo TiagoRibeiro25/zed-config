@@ -10,11 +10,12 @@
     "format_on_save": "off",
     "colorize_brackets": true,
     "agent": {
+        "sidebar_side": "right",
         "dock": "right",
         "default_model": {
             "effort": "high",
             "enable_thinking": true,
-            "model": "gpt-5.3-codex",
+            "model": "gpt-5.2-codex",
             "provider": "copilot_chat",
         },
         "favorite_models": [],
