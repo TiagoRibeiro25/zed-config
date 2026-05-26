@@ -20,12 +20,13 @@
     "format_on_save": "off",
     "colorize_brackets": true,
     "agent": {
+        "default_profile": "write",
         "sidebar_side": "right",
         "dock": "right",
         "default_model": {
             "effort": "high",
             "enable_thinking": true,
-            "model": "gemini-3.1-pro-preview",
+            "model": "gpt-5.2-codex",
             "provider": "copilot_chat",
         },
         "favorite_models": [],
