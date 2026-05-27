@@ -21,8 +21,8 @@
     "colorize_brackets": true,
     "agent": {
         "default_profile": "write",
-        "sidebar_side": "right",
-        "dock": "right",
+        "sidebar_side": "left",
+        "dock": "left",
         "default_model": {
             "effort": "high",
             "enable_thinking": true,
