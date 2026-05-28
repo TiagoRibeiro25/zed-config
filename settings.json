@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "agent_servers": {
+        "github-copilot-cli": {
+            "type": "registry"
+        }
+    },
     "lsp": {
         "live-server": {
             "initialization_options": {
@@ -21,8 +26,8 @@
     "colorize_brackets": true,
     "agent": {
         "default_profile": "write",
-        "sidebar_side": "left",
-        "dock": "left",
+        "sidebar_side": "right",
+        "dock": "right",
         "default_model": {
             "effort": "high",
             "enable_thinking": true,
