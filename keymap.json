@@ -9,8 +9,8 @@
     {
         "context": "Editor",
         "bindings": {
-            "alt-shift-f": "editor::Format",
-        },
+            "alt-shift-f": "editor::Format"
+        }
     },
     {
         "context": "Editor",
@@ -18,33 +18,33 @@
             "alt-shift-a": [
                 "editor::ToggleComments",
                 {
-                    "advance_downwards": false,
-                },
-            ],
-        },
+                    "advance_downwards": false
+                }
+            ]
+        }
     },
     {
         "context": "Workspace",
         "bindings": {
-            "ctrl-alt-b": "workspace::ToggleLeftDock",
-        },
+            "ctrl-alt-b": "workspace::ToggleLeftDock"
+        }
     },
     {
         "context": "Workspace",
         "unbind": {
-            "ctrl-b": "workspace::ToggleLeftDock",
-        },
+            "ctrl-b": "workspace::ToggleLeftDock"
+        }
     },
     {
         "context": "Workspace",
         "bindings": {
-            "ctrl-b": "workspace::ToggleRightDock",
-        },
+            "ctrl-b": "workspace::ToggleRightDock"
+        }
     },
     {
         "context": "Workspace",
         "unbind": {
-            "ctrl-alt-b": "workspace::ToggleRightDock",
-        },
-    },
+            "ctrl-alt-b": "workspace::ToggleRightDock"
+        }
+    }
 ]
