@@ -9,17 +9,17 @@
 {
     "agent_servers": {
         "github-copilot-cli": {
-            "type": "registry",
-        },
+            "type": "registry"
+        }
     },
     "lsp": {
         "live-server": {
             "initialization_options": {
                 "lazy": true,
                 "public": false,
-                "start_port": 3000,
-            },
-        },
+                "start_port": 3000
+            }
+        }
     },
     "cli_default_open_behavior": "existing_window",
     "format_on_save": "off",
@@ -32,97 +32,97 @@
             "effort": "high",
             "enable_thinking": true,
             "model": "gemini-3.1-pro-preview",
-            "provider": "copilot_chat",
+            "provider": "copilot_chat"
         },
         "favorite_models": [],
-        "model_parameters": [],
+        "model_parameters": []
     },
     "base_keymap": "VSCode",
     "buffer_font_family": "JetBrainsMono Nerd Font Mono",
     "buffer_font_size": 14.5,
     "buffer_line_height": {
-        "custom": 1.5,
+        "custom": 1.5
     },
     "collaboration_panel": {
-        "dock": "right",
+        "dock": "right"
     },
     "cursor_blink": true,
     "cursor_shape": "block",
     "edit_predictions": {
         "disabled_globs": [],
-        "provider": "copilot",
+        "provider": "copilot"
     },
     "ensure_final_newline_on_save": true,
     "file_types": {
-        "dotenv": [".env*", "*.env*"],
+        "dotenv": [".env*", "*.env*"]
     },
     "git": {
         "inline_blame": {
-            "enabled": false,
-        },
+            "enabled": false
+        }
     },
     "git_panel": {
-        "dock": "right",
+        "dock": "right"
     },
     "hard_tabs": false,
     "icon_theme": {
         "dark": "Material Icon Theme",
         "light": "Clean VSCode Icon Theme",
-        "mode": "dark",
+        "mode": "dark"
     },
     "theme_overrides": {
         "VSCode Dark Modern": {
             "syntax": {
                 "tag.component.jsx": {
-                    "color": "#4ec8b0",
-                },
-            },
-        },
+                    "color": "#4ec8b0"
+                }
+            }
+        }
     },
     "linked_edits": true,
     "minimap": {
-        "show": "never",
+        "show": "never"
     },
     "outline_panel": {
-        "dock": "right",
+        "dock": "right"
     },
     "prettier": {
-        "allowed": true,
+        "allowed": true
     },
     "project_panel": {
         "auto_fold_dirs": false,
-        "dock": "right",
+        "dock": "right"
     },
     "session": {
-        "trust_all_worktrees": true,
+        "trust_all_worktrees": true
     },
     "soft_wrap": "editor_width",
     "tab_size": 4,
     "tabs": {
-        "file_icons": true,
+        "file_icons": true
     },
     "telemetry": {
         "diagnostics": false,
-        "metrics": false,
+        "metrics": false
     },
     "terminal": {
         "blinking": "on",
         "font_family": "JetBrainsMono Nerd Font Mono",
-        "font_size": 14.0,
+        "font_size": 14.0
     },
     "theme": {
         "dark": "VSCode Dark Modern",
-        "light": "One Light",
+        "light": "One Light"
     },
     "toolbar": {
         "breadcrumbs": false,
-        "quick_actions": false,
+        "quick_actions": false
     },
     "ui_font_family": "JetBrainsMono Nerd Font Mono",
     "ui_font_size": 16,
     "show_whitespaces": "none",
     "sticky_scroll": {
-        "enabled": false,
+        "enabled": false
     },
     "diagnostics": {
         "button": true,
@@ -132,7 +132,7 @@
             "update_debounce_ms": 150,
             "padding": 4,
             "min_column": 0,
-            "max_severity": null,
-        },
-    },
+            "max_severity": null
+        }
+    }
 }
