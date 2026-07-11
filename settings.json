@@ -67,7 +67,7 @@
     "hard_tabs": false,
     "icon_theme": {
         "dark": "Material Icon Theme",
-        "light": "Clean VSCode Icon Theme",
+        "light": "Material Icon Theme",
         "mode": "dark"
     },
     "theme_overrides": {
