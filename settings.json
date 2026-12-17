@@ -35,6 +35,7 @@
     "cursor_blink": true,
     "cursor_shape": "block",
     "edit_predictions": {
+        "mode": "eager",
         "allow_data_collection": "no",
         "disabled_globs": [],
         "provider": "copilot"
